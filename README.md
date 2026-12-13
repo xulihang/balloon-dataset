@@ -4,7 +4,7 @@ A collection of comics for training a balloon detection model
 
 Trained models using YOLOv26:
 
-Manga balloon and panel detection model (exported from [manga-panel-detector-yolo26n](https://huggingface.co/leoxs22/manga-panel-detector-yolo26n)): [manga-panel.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-panel.zip)
+Manga balloon and panel detection model (exported from [manga-panel-detector-yolo26n](https://huggingface.co/leoxs22/manga-panel-detector-yolo26n)): [Download manga-panel.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-panel.zip)
 
 Trained models using YOLOv8:
 
