@@ -32,6 +32,8 @@ The default manga models equipped in ImageTrans can translate quickly, but are n
 
 For accurate manga translation, you can use the `koharu-layout-rfdetr-seg-2xl-1152` model along with [baberuOCR](https://github.com/xulihang/ImageTrans_plugins/tree/master/baberuOCR), which can detect sound effect words.
 
+For colored Japanese CG images, the RFDETR CG model is recommended.
+
 ## Blog
 
 [How to Train a YOLOv8 Object Detection Model](https://www.basiccat.org/how-to-train-yolov8-object-detection-model/)
