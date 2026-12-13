@@ -2,6 +2,8 @@
 
 A collection of comics for training a balloon detection model
 
+## Trained Models
+
 | Category | Model / Description | Download |
 |---|---|---|
 | YOLOv26 | Manga balloon and panel detection model (exported from manga-panel-detector-yolo26n) | [manga-panel.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-panel.zip) |
