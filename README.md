@@ -2,29 +2,19 @@
 
 A collection of comics for training a balloon detection model
 
-Trained models using YOLOv26:
-
-Manga balloon and panel detection model (exported from [manga-panel-detector-yolo26n](https://huggingface.co/leoxs22/manga-panel-detector-yolo26n)): [Download manga-panel.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-panel.zip)
-
-Trained models using YOLOv8:
-
-* Chinese webtoon model trained on SQ: [Download chinese_webtoon.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/chinese_webtoon.zip)
-* Korean webtoon model: [Download korean_webtoon.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/korean_webtoon.zip)
-* Model trained on 8k Manga, Webtoon, Manhua and Western Comic style Images by [comic-translate](https://github.com/ogkalu2/comic-translate): [Download comic-speech-bubble.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/comic-speech-bubble.zip)
-* [Japanese manga and Artist CG model](https://github.com/xulihang/ImageTrans-docs/issues/711): [Download japanese-manga.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/japanese-manga.zip)
-* [Japanese manga and Artist CG model (single line mode)](https://github.com/xulihang/ImageTrans-docs/issues/711): [Download japanese-lines.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/japanese-lines.zip)
-
-Trained models using RFDETR:
-
-* [Japanese manga and Artist CG model (single line mode)](https://github.com/xulihang/ImageTrans-docs/issues/1069): [Download rfdetr.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/rfdetr.zip)
-* [koharu-layout-rfdetr-seg-2xl-1152](https://hf-mirror.com/mayocream/koharu-layout-rfdetr-seg-2xl-1152/tree/main): [Download manga-with-layout.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout.zip) It can detect text, panels and balloons. It can generate the mask of text as well.
-* [koharu-layout-rfdetr](https://hf-mirror.com/DevilishDaoSaint/koharu-layout-rfdetr): [Download manga-with-layout-768px.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout-768px.zip) 768p lite version of the koharu layout rfdetr model. It can detect text, panels and balloons. It cannot generate the mask of text. 5 times faster on CPU.
-
-
-Trained models using Scaled YOLOv4:
-
-* [Japanese manga model](https://github.com/xulihang/ImageTrans-docs/issues/135)
-* Comics model trained on eBDtheque: [yolo_darknet.zip](https://github.com/xulihang/ObjectDetector/releases/download/models/yolo_darknet.zip)
+| Category | Model / Description | Download |
+|---|---|---|
+| YOLOv26 | Manga balloon and panel detection model (exported from manga-panel-detector-yolo26n) | [manga-panel.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-panel.zip) |
+| YOLOv8 | Chinese webtoon model trained on SQ | [chinese_webtoon.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/chinese_webtoon.zip) |
+| YOLOv8 | Korean webtoon model | [korean_webtoon.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/korean_webtoon.zip) |
+| YOLOv8 | Model trained on 8k Manga, Webtoon, Manhua and Western Comic style Images by comic-translate | [comic-speech-bubble.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/comic-speech-bubble.zip) |
+| YOLOv8 | Japanese manga and Artist CG model | [japanese-manga.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/japanese-manga.zip) |
+| YOLOv8 | Japanese manga and Artist CG model (single line mode) | [japanese-lines.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/japanese-lines.zip) |
+| RFDETR | Japanese manga and Artist CG model (single line mode) | [rfdetr.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/rfdetr.zip) |
+| RFDETR | koharu-layout-rfdetr-seg-2xl-1152: It can detect text, panels and balloons. It can generate the mask of text as well. | [manga-with-layout.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout.zip) |
+| RFDETR | koharu-layout-rfdetr: 768p lite version of the koharu layout rfdetr model. It can detect text, panels and balloons. It cannot generate the mask of text. 5 times faster on CPU. | [manga-with-layout-768px.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout-768px.zip) |
+| Scaled YOLOv4 | Comics model trained on eBDtheque | [yolo_darknet.zip](https://github.com/xulihang/ObjectDetector/releases/download/models/yolo_darknet.zip) |
+| Other Models | PPOCRv6 for manga | [PPOCRv6-manga-det.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/PPOCRv6-manga-det.zip) |
 
 ## Use the Models in ImageTrans
 
