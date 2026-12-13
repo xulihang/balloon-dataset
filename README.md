@@ -24,8 +24,7 @@ PS: if you have the model in `.pt` format and would like to use GPU, you can use
 
 ## Other Models
 
-* PPDocLayout: <https://github.com/xulihang/PP_DocLayout_ONNX> It can detect text and document layout, and restore the reading order.
-* PPOCRv6 for manga: <https://huggingface.co/Kellenok/PP-OCRv6_manga> [download link](https://github.com/xulihang/balloon-dataset/releases/download/models/PPOCRv6-manga-det.zip)
+PPDocLayout: <https://github.com/xulihang/PP_DocLayout_ONNX> It can detect text and document layout, and restore the reading order.
 
 ## Recommended Japanese Manga Models
 
