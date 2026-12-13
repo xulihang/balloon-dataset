@@ -18,11 +18,7 @@ A collection of comics for training a balloon detection model
 
 ## Use the Models in ImageTrans
 
-1. Put the model files in ImageTrans's folder or the project folder.
-2. Enable offline balloon detection in Preferences.
-3. Use the balloon detection operation in ImageTrans to detect balloons.
-
-You can also make a folder under `models` under ImageTrans's root and put the model files in it. Then, you can select which model to use in the project settings.
+Make a folder, put the model files in it and put the folder under ImageTrans's `models` folder. Then, you can select which model to use in the project settings.
 
 PS: if you have the model in `.pt` format and would like to use GPU, you can use this server to run the inference: https://github.com/xulihang/YOLO-Server
 
