@@ -14,7 +14,7 @@ A collection of comics for training a balloon detection model
 | YOLOv8 | Japanese manga and Artist CG model (single line mode) | [japanese-lines.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/japanese-lines.zip) |
 | RFDETR | Japanese manga and Artist CG model (single line mode) | [rfdetr.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/rfdetr.zip) |
 | RFDETR | koharu-layout-rfdetr-seg-2xl-1152: It can detect text, panels and balloons. It can generate the mask of text as well. | [manga-with-layout.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout.zip) |
-| RFDETR | koharu-layout-rfdetr: 768p lite version of the koharu layout rfdetr model. It can detect text, panels and balloons. It cannot generate the mask of text. 5 times faster on CPU. | [manga-with-layout-768px.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout-768px.zip) |
+| RFDETR | koharu-layout-rfdetr: 768p lite version of the koharu layout rfdetr model by [XianScan](https://github.com/ArbenApura/xianscan-rust). It can detect text, panels and balloons. It cannot generate the mask of text. 5 times faster on CPU. | [manga-with-layout-768px.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/manga-with-layout-768px.zip) |
 | Scaled YOLOv4 | Comics model trained on eBDtheque | [yolo_darknet.zip](https://github.com/xulihang/ObjectDetector/releases/download/models/yolo_darknet.zip) |
 | Other Models | PPOCRv6 for manga | [PPOCRv6-manga-det.zip](https://github.com/xulihang/balloon-dataset/releases/download/models/PPOCRv6-manga-det.zip) |
 
